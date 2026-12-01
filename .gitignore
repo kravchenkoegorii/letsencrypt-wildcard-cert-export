@@ -1,0 +1,15 @@
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash*.log
+*.pem
+*.key
+*.pfx
+*.p12
+le-export*/
+
+.idea/
+
+/artifacts/
